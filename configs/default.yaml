@@ -1,0 +1,16 @@
+llm:
+  base_url: ${MIMO_BASE_URL}
+  api_key: ${MIMO_API_KEY}
+  model: ${MIMO_MODEL:-mimo-agent}
+  timeout_seconds: 120
+  temperature: 0.2
+  max_tokens: 2048
+
+benchmark:
+  max_repair_rounds: 2
+  stop_on_pass: true
+  save_trace: true
+
+runtime:
+  locale: zh-CN
+  timezone: Asia/Shanghai
